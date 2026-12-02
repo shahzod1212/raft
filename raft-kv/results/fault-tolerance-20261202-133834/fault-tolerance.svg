@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="600" y="35" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">RAFT fault tolerance: writes and leader recovery</text>
+<text x="600" y="59" text-anchor="middle" font-family="Arial" font-size="13" fill="#555">Green points are successful writes; red points are checks made while no stable leader was available</text>
+<text transform="translate(24 267.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="13">Write or leader-check duration (ms)</text>
+<text x="617.5" y="505" text-anchor="middle" font-family="Arial" font-size="13">Elapsed experiment time (seconds)</text>
+<line x1="85" y1="455.0" x2="1150" y2="455.0" stroke="#e5e7eb"/>
+<text x="75" y="459.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">0</text>
+<text x="85.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">0.0</text>
+<line x1="85" y1="380.0" x2="1150" y2="380.0" stroke="#e5e7eb"/>
+<text x="75" y="384.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">16</text>
+<text x="298.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">13.3</text>
+<line x1="85" y1="305.0" x2="1150" y2="305.0" stroke="#e5e7eb"/>
+<text x="75" y="309.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">31</text>
+<text x="511.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">26.6</text>
+<line x1="85" y1="230.0" x2="1150" y2="230.0" stroke="#e5e7eb"/>
+<text x="75" y="234.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">47</text>
+<text x="724.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">39.9</text>
+<line x1="85" y1="155.0" x2="1150" y2="155.0" stroke="#e5e7eb"/>
+<text x="75" y="159.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">63</text>
+<text x="937.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">53.2</text>
+<line x1="85" y1="80.0" x2="1150" y2="80.0" stroke="#e5e7eb"/>
+<text x="75" y="84.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">78</text>
+<text x="1150.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">66.5</text>
+<rect x="532.6" y="80" width="4.8" height="375" fill="#2563eb" opacity="0.07"/>
+<text x="535.0" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Baseline</text>
+<circle cx="532.6" cy="194.9" r="3.5" fill="#111827"><title>Baseline; write; duration 54.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="533.3" cy="328.1" r="3.5" fill="#111827"><title>Baseline; write; duration 26.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="533.7" cy="311.9" r="3.5" fill="#111827"><title>Baseline; write; duration 29.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="534.2" cy="328.1" r="3.5" fill="#111827"><title>Baseline; write; duration 26.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="534.7" cy="301.3" r="3.5" fill="#111827"><title>Baseline; write; duration 32.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="535.2" cy="318.1" r="3.5" fill="#111827"><title>Baseline; write; duration 28.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="535.9" cy="234.1" r="3.5" fill="#111827"><title>Baseline; write; duration 46.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="536.4" cy="312.9" r="3.5" fill="#111827"><title>Baseline; write; duration 29.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="536.8" cy="320.6" r="3.5" fill="#111827"><title>Baseline; write; duration 28.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="537.3" cy="302.0" r="3.5" fill="#111827"><title>Baseline; write; duration 31.93 ms; 1 attempts; success 1; </title></circle>
+<rect x="557.0" y="80" width="5.5" height="375" fill="#f59e0b" opacity="0.07"/>
+<text x="559.7" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Follower offline</text>
+<circle cx="557.0" cy="291.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 34.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.4" cy="317.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 28.75 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.9" cy="327.9" r="3.5" fill="#111827"><title>Follower offline; write; duration 26.53 ms; 1 attempts; success 1; </title></circle>
+<circle cx="558.5" cy="264.2" r="3.5" fill="#111827"><title>Follower offline; write; duration 39.84 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.0" cy="293.2" r="3.5" fill="#111827"><title>Follower offline; write; duration 33.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.5" cy="314.0" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.4" cy="205.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 52.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.8" cy="315.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.07 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.9" cy="148.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 63.97 ms; 1 attempts; success 1; </title></circle>
+<circle cx="562.4" cy="281.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 36.24 ms; 1 attempts; success 1; </title></circle>
+<rect x="852.1" y="80" width="3.9" height="375" fill="#10b981" opacity="0.07"/>
+<text x="854.0" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Follower rejoined</text>
+<circle cx="852.1" cy="143.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 65.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="852.6" cy="291.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 34.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="853.0" cy="336.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.69 ms; 1 attempts; success 1; </title></circle>
+<circle cx="853.5" cy="326.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 26.93 ms; 1 attempts; success 1; </title></circle>
+<circle cx="854.0" cy="310.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 30.27 ms; 1 attempts; success 1; </title></circle>
+<circle cx="854.4" cy="320.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 28.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="854.8" cy="335.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="855.2" cy="339.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="855.6" cy="334.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 25.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="856.0" cy="337.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.55 ms; 1 attempts; success 1; </title></circle>
+<rect x="872.4" y="80" width="13.8" height="375" fill="#dc2626" opacity="0.07"/>
+<text x="879.3" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Leader failover</text>
+<circle cx="872.4" cy="374.3" r="3.5" fill="#dc2626"><title>Leader failover; leader-probe; duration 16.85 ms; 1 attempts; success 0; NO_LEADER</title></circle>
+<circle cx="876.0" cy="383.9" r="3.5" fill="#dc2626"><title>Leader failover; leader-probe; duration 14.85 ms; 1 attempts; success 0; LEADER_UNCONFIRMED</title></circle>
+<circle cx="881.0" cy="128.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 68.07 ms; 1 attempts; success 1; </title></circle>
+<circle cx="881.9" cy="217.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 49.55 ms; 1 attempts; success 1; </title></circle>
+<circle cx="882.4" cy="314.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 29.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="882.9" cy="293.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 33.69 ms; 1 attempts; success 1; </title></circle>
+<circle cx="883.4" cy="322.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 27.73 ms; 1 attempts; success 1; </title></circle>
+<circle cx="883.9" cy="305.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 31.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="884.3" cy="333.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 25.38 ms; 1 attempts; success 1; </title></circle>
+<circle cx="884.7" cy="322.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 27.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="885.5" cy="224.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 48.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="886.2" cy="254.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 41.80 ms; 1 attempts; success 1; </title></circle>
+<rect x="1146.3" y="80" width="3.7" height="375" fill="#10b981" opacity="0.07"/>
+<text x="1148.1" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Cluster recovered</text>
+<circle cx="1146.3" cy="271.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 38.32 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1146.7" cy="333.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1147.1" cy="330.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.95 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1147.5" cy="331.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.79 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1147.9" cy="343.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1148.3" cy="319.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 28.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1148.8" cy="316.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 28.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1149.2" cy="331.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1149.6" cy="335.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.05 ms; 1 attempts; success 1; </title></circle>
+<circle cx="1150.0" cy="338.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.26 ms; 1 attempts; success 1; </title></circle>
+<rect x="871.9" y="80" width="9.1" height="375" fill="#dc2626" opacity="0.16"/>
+<line x1="871.9" y1="80" x2="871.9" y2="455" stroke="#991b1b" stroke-dasharray="6 4"/>
+<line x1="881.0" y1="80" x2="881.0" y2="455" stroke="#991b1b" stroke-dasharray="6 4"/>
+<text x="876.9" y="94" font-family="Arial" font-size="11" fill="#991b1b">Leader outage / election</text>
+<circle cx="465" cy="565" r="4" fill="#111827"/>
+<text x="475" y="569" font-family="Arial" font-size="12">successful write</text>
+<circle cx="620" cy="565" r="4" fill="#dc2626"/>
+<text x="630" y="569" font-family="Arial" font-size="12">no stable leader / failed write</text>
+<text x="85" y="590" font-family="Arial" font-size="11" fill="#333">Baseline: 10/10 writes succeeded; 0 no-leader checks; mean write 33.4 ms</text>
+<text x="85" y="606" font-family="Arial" font-size="11" fill="#333">Follower offline: 10/10 writes succeeded; 0 no-leader checks; mean write 37.4 ms</text>
+<text x="85" y="622" font-family="Arial" font-size="11" fill="#333">Follower rejoined: 10/10 writes succeeded; 0 no-leader checks; mean write 30.8 ms</text>
+<text x="85" y="638" font-family="Arial" font-size="11" fill="#333">Leader failover: 10/10 writes succeeded; 2 no-leader checks; mean write 38.3 ms; leader recovery 569 ms</text>
+<text x="85" y="654" font-family="Arial" font-size="11" fill="#333">Cluster recovered: 10/10 writes succeeded; 0 no-leader checks; mean write 27.1 ms</text>
+</svg>

@@ -1,0 +1,302 @@
+2026/12/02-12:12:17.523323 2004 RocksDB version: 9.7.4
+2026/12/02-12:12:17.523514 2004 Git sha 3c27a3dde0993210c5cc30d99717093f7537916f
+2026/12/02-12:12:17.523564 2004 Compile date 2024-12-02 10:46:07
+2026/12/02-12:12:17.523600 2004 DB SUMMARY
+2026/12/02-12:12:17.523638 2004 Host name (Env):  DESKTOP-UKPE0NB
+2026/12/02-12:12:17.523661 2004 DB Session ID:  TZ2H3CL5OCGKWOF3TMHU
+2026/12/02-12:12:17.525405 2004 CURRENT file:  CURRENT
+2026/12/02-12:12:17.525457 2004 IDENTITY file:  IDENTITY
+2026/12/02-12:12:17.525698 2004 MANIFEST file:  MANIFEST-000010 size: 250 Bytes
+2026/12/02-12:12:17.525750 2004 SST files in data\node1\state dir, Total Num: 1, files: 000008.sst 
+2026/12/02-12:12:17.525779 2004 Write Ahead Log file in data\node1\state: 000009.log size: 117 ; 
+2026/12/02-12:12:17.526116 2004                         Options.error_if_exists: 0
+2026/12/02-12:12:17.526144 2004                       Options.create_if_missing: 1
+2026/12/02-12:12:17.526154 2004                         Options.paranoid_checks: 1
+2026/12/02-12:12:17.526161 2004             Options.flush_verify_memtable_count: 1
+2026/12/02-12:12:17.526168 2004          Options.compaction_verify_record_count: 1
+2026/12/02-12:12:17.526175 2004                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/02-12:12:17.526183 2004        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/02-12:12:17.526190 2004                                     Options.env: 000001DB74B71510
+2026/12/02-12:12:17.526198 2004                                      Options.fs: WinFS
+2026/12/02-12:12:17.526206 2004                                Options.info_log: 000001DB7428A0B0
+2026/12/02-12:12:17.526213 2004                Options.max_file_opening_threads: 16
+2026/12/02-12:12:17.526220 2004                              Options.statistics: 0000000000000000
+2026/12/02-12:12:17.526227 2004                               Options.use_fsync: 0
+2026/12/02-12:12:17.526234 2004                       Options.max_log_file_size: 0
+2026/12/02-12:12:17.526242 2004                  Options.max_manifest_file_size: 1073741824
+2026/12/02-12:12:17.526250 2004                   Options.log_file_time_to_roll: 0
+2026/12/02-12:12:17.526258 2004                       Options.keep_log_file_num: 1000
+2026/12/02-12:12:17.526265 2004                    Options.recycle_log_file_num: 0
+2026/12/02-12:12:17.526272 2004                         Options.allow_fallocate: 1
+2026/12/02-12:12:17.526279 2004                        Options.allow_mmap_reads: 0
+2026/12/02-12:12:17.526287 2004                       Options.allow_mmap_writes: 0
+2026/12/02-12:12:17.526294 2004                        Options.use_direct_reads: 0
+2026/12/02-12:12:17.526301 2004                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/02-12:12:17.526309 2004          Options.create_missing_column_families: 0
+2026/12/02-12:12:17.526316 2004                              Options.db_log_dir: 
+2026/12/02-12:12:17.526323 2004                                 Options.wal_dir: 
+2026/12/02-12:12:17.526330 2004                Options.table_cache_numshardbits: 6
+2026/12/02-12:12:17.526337 2004                         Options.WAL_ttl_seconds: 0
+2026/12/02-12:12:17.526344 2004                       Options.WAL_size_limit_MB: 0
+2026/12/02-12:12:17.526351 2004                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/02-12:12:17.526359 2004             Options.manifest_preallocation_size: 4194304
+2026/12/02-12:12:17.526366 2004                     Options.is_fd_close_on_exec: 1
+2026/12/02-12:12:17.526373 2004                   Options.advise_random_on_open: 1
+2026/12/02-12:12:17.526380 2004                    Options.db_write_buffer_size: 0
+2026/12/02-12:12:17.526387 2004                    Options.write_buffer_manager: 000001DB74B719C0
+2026/12/02-12:12:17.526395 2004           Options.random_access_max_buffer_size: 1048576
+2026/12/02-12:12:17.526402 2004                      Options.use_adaptive_mutex: 0
+2026/12/02-12:12:17.526409 2004                            Options.rate_limiter: 0000000000000000
+2026/12/02-12:12:17.526417 2004     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/02-12:12:17.526486 2004                       Options.wal_recovery_mode: 2
+2026/12/02-12:12:17.526502 2004                  Options.enable_thread_tracking: 0
+2026/12/02-12:12:17.526510 2004                  Options.enable_pipelined_write: 0
+2026/12/02-12:12:17.526517 2004                  Options.unordered_write: 0
+2026/12/02-12:12:17.526524 2004         Options.allow_concurrent_memtable_write: 1
+2026/12/02-12:12:17.526531 2004      Options.enable_write_thread_adaptive_yield: 1
+2026/12/02-12:12:17.526538 2004             Options.write_thread_max_yield_usec: 100
+2026/12/02-12:12:17.526545 2004            Options.write_thread_slow_yield_usec: 3
+2026/12/02-12:12:17.526552 2004                               Options.row_cache: None
+2026/12/02-12:12:17.526560 2004                              Options.wal_filter: None
+2026/12/02-12:12:17.526567 2004             Options.avoid_flush_during_recovery: 0
+2026/12/02-12:12:17.526574 2004             Options.allow_ingest_behind: 0
+2026/12/02-12:12:17.526581 2004             Options.two_write_queues: 0
+2026/12/02-12:12:17.526588 2004             Options.manual_wal_flush: 0
+2026/12/02-12:12:17.526595 2004             Options.wal_compression: 0
+2026/12/02-12:12:17.526602 2004             Options.background_close_inactive_wals: 0
+2026/12/02-12:12:17.526609 2004             Options.atomic_flush: 0
+2026/12/02-12:12:17.526616 2004             Options.avoid_unnecessary_blocking_io: 0
+2026/12/02-12:12:17.526623 2004             Options.prefix_seek_opt_in_only: 0
+2026/12/02-12:12:17.526630 2004                 Options.persist_stats_to_disk: 0
+2026/12/02-12:12:17.526637 2004                 Options.write_dbid_to_manifest: 1
+2026/12/02-12:12:17.526644 2004                 Options.write_identity_file: 1
+2026/12/02-12:12:17.526651 2004                 Options.log_readahead_size: 0
+2026/12/02-12:12:17.526658 2004                 Options.file_checksum_gen_factory: Unknown
+2026/12/02-12:12:17.526665 2004                 Options.best_efforts_recovery: 0
+2026/12/02-12:12:17.526672 2004                Options.max_bgerror_resume_count: 2147483647
+2026/12/02-12:12:17.526680 2004            Options.bgerror_resume_retry_interval: 1000000
+2026/12/02-12:12:17.526687 2004             Options.allow_data_in_errors: 0
+2026/12/02-12:12:17.526694 2004             Options.db_host_id: __hostname__
+2026/12/02-12:12:17.526701 2004             Options.enforce_single_del_contracts: true
+2026/12/02-12:12:17.526710 2004             Options.metadata_write_temperature: kUnknown
+2026/12/02-12:12:17.526718 2004             Options.wal_write_temperature: kUnknown
+2026/12/02-12:12:17.526725 2004             Options.max_background_jobs: 2
+2026/12/02-12:12:17.526732 2004             Options.max_background_compactions: -1
+2026/12/02-12:12:17.526740 2004             Options.max_subcompactions: 1
+2026/12/02-12:12:17.526747 2004             Options.avoid_flush_during_shutdown: 0
+2026/12/02-12:12:17.526754 2004           Options.writable_file_max_buffer_size: 1048576
+2026/12/02-12:12:17.526761 2004             Options.delayed_write_rate : 16777216
+2026/12/02-12:12:17.526768 2004             Options.max_total_wal_size: 0
+2026/12/02-12:12:17.526775 2004             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/02-12:12:17.526782 2004                   Options.stats_dump_period_sec: 600
+2026/12/02-12:12:17.526790 2004                 Options.stats_persist_period_sec: 600
+2026/12/02-12:12:17.526797 2004                 Options.stats_history_buffer_size: 1048576
+2026/12/02-12:12:17.526804 2004                          Options.max_open_files: -1
+2026/12/02-12:12:17.526811 2004                          Options.bytes_per_sync: 0
+2026/12/02-12:12:17.526818 2004                      Options.wal_bytes_per_sync: 0
+2026/12/02-12:12:17.526825 2004                   Options.strict_bytes_per_sync: 0
+2026/12/02-12:12:17.526832 2004       Options.compaction_readahead_size: 2097152
+2026/12/02-12:12:17.526840 2004                  Options.max_background_flushes: -1
+2026/12/02-12:12:17.526882 2004 Options.daily_offpeak_time_utc: 
+2026/12/02-12:12:17.526907 2004 Compression algorithms supported:
+2026/12/02-12:12:17.526926 2004 	kZSTD supported: 1
+2026/12/02-12:12:17.526934 2004 	kSnappyCompression supported: 1
+2026/12/02-12:12:17.526942 2004 	kBZip2Compression supported: 0
+2026/12/02-12:12:17.526949 2004 	kZlibCompression supported: 1
+2026/12/02-12:12:17.526956 2004 	kLZ4Compression supported: 1
+2026/12/02-12:12:17.526964 2004 	kXpressCompression supported: 0
+2026/12/02-12:12:17.526971 2004 	kLZ4HCCompression supported: 1
+2026/12/02-12:12:17.526978 2004 	kZSTDNotFinalCompression supported: 1
+2026/12/02-12:12:17.526995 2004 Fast CRC32 supported: Not supported on x86
+2026/12/02-12:12:17.527004 2004 DMutex implementation: std::mutex
+2026/12/02-12:12:17.527012 2004 Jemalloc supported: 0
+2026/12/02-12:12:17.530116 2004 [db\version_set.cc:6068] Recovering from manifest file: data\node1\state/MANIFEST-000010
+2026/12/02-12:12:17.530729 2004 [db\column_family.cc:629] --------------- Options for column family [default]:
+2026/12/02-12:12:17.530761 2004               Options.comparator: leveldb.BytewiseComparator
+2026/12/02-12:12:17.530777 2004           Options.merge_operator: None
+2026/12/02-12:12:17.530787 2004        Options.compaction_filter: None
+2026/12/02-12:12:17.530794 2004        Options.compaction_filter_factory: None
+2026/12/02-12:12:17.530801 2004  Options.sst_partitioner_factory: None
+2026/12/02-12:12:17.530808 2004         Options.memtable_factory: SkipListFactory
+2026/12/02-12:12:17.530816 2004            Options.table_factory: BlockBasedTable
+2026/12/02-12:12:17.530878 2004            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (000001DB744A4D90)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 000001DB727B7530
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: 0000000000000000
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 6
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2026/12/02-12:12:17.530889 2004        Options.write_buffer_size: 67108864
+2026/12/02-12:12:17.530897 2004  Options.max_write_buffer_number: 2
+2026/12/02-12:12:17.530904 2004          Options.compression: Snappy
+2026/12/02-12:12:17.530912 2004                  Options.bottommost_compression: Disabled
+2026/12/02-12:12:17.530919 2004       Options.prefix_extractor: nullptr
+2026/12/02-12:12:17.530927 2004   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2026/12/02-12:12:17.530934 2004             Options.num_levels: 7
+2026/12/02-12:12:17.530941 2004        Options.min_write_buffer_number_to_merge: 1
+2026/12/02-12:12:17.530948 2004     Options.max_write_buffer_number_to_maintain: 0
+2026/12/02-12:12:17.530955 2004     Options.max_write_buffer_size_to_maintain: 0
+2026/12/02-12:12:17.530962 2004            Options.bottommost_compression_opts.window_bits: -14
+2026/12/02-12:12:17.530970 2004                  Options.bottommost_compression_opts.level: 32767
+2026/12/02-12:12:17.530978 2004               Options.bottommost_compression_opts.strategy: 0
+2026/12/02-12:12:17.530985 2004         Options.bottommost_compression_opts.max_dict_bytes: 0
+2026/12/02-12:12:17.530992 2004         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2026/12/02-12:12:17.531006 2004         Options.bottommost_compression_opts.parallel_threads: 1
+2026/12/02-12:12:17.531017 2004                  Options.bottommost_compression_opts.enabled: false
+2026/12/02-12:12:17.531024 2004         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2026/12/02-12:12:17.531032 2004         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2026/12/02-12:12:17.531040 2004            Options.compression_opts.window_bits: -14
+2026/12/02-12:12:17.531047 2004                  Options.compression_opts.level: 32767
+2026/12/02-12:12:17.531054 2004               Options.compression_opts.strategy: 0
+2026/12/02-12:12:17.531061 2004         Options.compression_opts.max_dict_bytes: 0
+2026/12/02-12:12:17.531069 2004         Options.compression_opts.zstd_max_train_bytes: 0
+2026/12/02-12:12:17.531076 2004         Options.compression_opts.use_zstd_dict_trainer: true
+2026/12/02-12:12:17.531098 2004         Options.compression_opts.parallel_threads: 1
+2026/12/02-12:12:17.531106 2004                  Options.compression_opts.enabled: false
+2026/12/02-12:12:17.531113 2004         Options.compression_opts.max_dict_buffer_bytes: 0
+2026/12/02-12:12:17.531121 2004      Options.level0_file_num_compaction_trigger: 4
+2026/12/02-12:12:17.531128 2004          Options.level0_slowdown_writes_trigger: 20
+2026/12/02-12:12:17.531135 2004              Options.level0_stop_writes_trigger: 36
+2026/12/02-12:12:17.531142 2004                   Options.target_file_size_base: 67108864
+2026/12/02-12:12:17.531149 2004             Options.target_file_size_multiplier: 1
+2026/12/02-12:12:17.531156 2004                Options.max_bytes_for_level_base: 268435456
+2026/12/02-12:12:17.531164 2004 Options.level_compaction_dynamic_level_bytes: 1
+2026/12/02-12:12:17.531171 2004          Options.max_bytes_for_level_multiplier: 10.000000
+2026/12/02-12:12:17.531180 2004 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2026/12/02-12:12:17.531187 2004 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2026/12/02-12:12:17.531195 2004 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2026/12/02-12:12:17.531202 2004 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2026/12/02-12:12:17.531209 2004 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2026/12/02-12:12:17.531216 2004 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2026/12/02-12:12:17.531223 2004 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2026/12/02-12:12:17.531230 2004       Options.max_sequential_skip_in_iterations: 8
+2026/12/02-12:12:17.531237 2004                    Options.max_compaction_bytes: 1677721600
+2026/12/02-12:12:17.531245 2004                        Options.arena_block_size: 1048576
+2026/12/02-12:12:17.531253 2004   Options.soft_pending_compaction_bytes_limit: 68719476736
+2026/12/02-12:12:17.531260 2004   Options.hard_pending_compaction_bytes_limit: 274877906944
+2026/12/02-12:12:17.531267 2004                Options.disable_auto_compactions: 0
+2026/12/02-12:12:17.531276 2004                        Options.compaction_style: kCompactionStyleLevel
+2026/12/02-12:12:17.531285 2004                          Options.compaction_pri: kMinOverlappingRatio
+2026/12/02-12:12:17.531292 2004 Options.compaction_options_universal.size_ratio: 1
+2026/12/02-12:12:17.531300 2004 Options.compaction_options_universal.min_merge_width: 2
+2026/12/02-12:12:17.531307 2004 Options.compaction_options_universal.max_merge_width: 4294967295
+2026/12/02-12:12:17.531314 2004 Options.compaction_options_universal.max_size_amplification_percent: 200
+2026/12/02-12:12:17.531322 2004 Options.compaction_options_universal.compression_size_percent: -1
+2026/12/02-12:12:17.531330 2004 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2026/12/02-12:12:17.531337 2004 Options.compaction_options_universal.max_read_amp: -1
+2026/12/02-12:12:17.531345 2004 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2026/12/02-12:12:17.531352 2004 Options.compaction_options_fifo.allow_compaction: 0
+2026/12/02-12:12:17.531362 2004                   Options.table_properties_collectors: 
+2026/12/02-12:12:17.531435 2004                   Options.inplace_update_support: 0
+2026/12/02-12:12:17.531450 2004                 Options.inplace_update_num_locks: 10000
+2026/12/02-12:12:17.531458 2004               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2026/12/02-12:12:17.531478 2004               Options.memtable_whole_key_filtering: 0
+2026/12/02-12:12:17.531487 2004   Options.memtable_huge_page_size: 0
+2026/12/02-12:12:17.531495 2004                           Options.bloom_locality: 0
+2026/12/02-12:12:17.531502 2004                    Options.max_successive_merges: 0
+2026/12/02-12:12:17.531509 2004             Options.strict_max_successive_merges: 0
+2026/12/02-12:12:17.531516 2004                Options.optimize_filters_for_hits: 0
+2026/12/02-12:12:17.531523 2004                Options.paranoid_file_checks: 0
+2026/12/02-12:12:17.531530 2004                Options.force_consistency_checks: 1
+2026/12/02-12:12:17.531537 2004                Options.report_bg_io_stats: 0
+2026/12/02-12:12:17.531544 2004                               Options.ttl: 2592000
+2026/12/02-12:12:17.531552 2004          Options.periodic_compaction_seconds: 0
+2026/12/02-12:12:17.531560 2004                        Options.default_temperature: kUnknown
+2026/12/02-12:12:17.531567 2004  Options.preclude_last_level_data_seconds: 0
+2026/12/02-12:12:17.531574 2004    Options.preserve_internal_time_seconds: 0
+2026/12/02-12:12:17.531581 2004                       Options.enable_blob_files: false
+2026/12/02-12:12:17.531589 2004                           Options.min_blob_size: 0
+2026/12/02-12:12:17.531596 2004                          Options.blob_file_size: 268435456
+2026/12/02-12:12:17.531604 2004                   Options.blob_compression_type: NoCompression
+2026/12/02-12:12:17.531611 2004          Options.enable_blob_garbage_collection: false
+2026/12/02-12:12:17.531619 2004      Options.blob_garbage_collection_age_cutoff: 0.250000
+2026/12/02-12:12:17.531628 2004 Options.blob_garbage_collection_force_threshold: 1.000000
+2026/12/02-12:12:17.531636 2004          Options.blob_compaction_readahead_size: 0
+2026/12/02-12:12:17.531643 2004                Options.blob_file_starting_level: 0
+2026/12/02-12:12:17.531650 2004         Options.experimental_mempurge_threshold: 0.000000
+2026/12/02-12:12:17.531658 2004            Options.memtable_max_range_deletions: 0
+2026/12/02-12:12:17.536163 2004 [db\version_set.cc:6126] Recovered from manifest file:data\node1\state/MANIFEST-000010 succeeded,manifest_file_number is 10, next_file_number is 12, last_sequence is 362, log_number is 5,prev_log_number is 0,max_column_family is 0,min_log_number_to_keep is 5
+2026/12/02-12:12:17.536216 2004 [db\version_set.cc:6135] Column family [default] (ID 0), log number is 5
+2026/12/02-12:12:17.537777 2004 [db\db_impl\db_impl_open.cc:685] DB ID: 02506f82-ee07-11f1-b5da-f09e4a4b8c7c
+2026/12/02-12:12:17.540869 2004 EVENT_LOG_v1 {"time_micros": 1796209937540434, "job": 1, "event": "recovery_started", "wal_files": [9]}
+2026/12/02-12:12:17.540900 2004 [db\db_impl\db_impl_open.cc:1188] Recovering log #9 mode 2
+2026/12/02-12:12:17.547856 2004 EVENT_LOG_v1 {"time_micros": 1796209937547761, "cf_name": "default", "job": 1, "event": "table_file_creation", "file_number": 13, "file_size": 1062, "file_checksum": "", "file_checksum_func_name": "Unknown", "smallest_seqno": 365, "largest_seqno": 365, "table_properties": {"data_size": 35, "index_size": 26, "index_partitions": 0, "top_level_index_size": 0, "index_key_is_user_key": 1, "index_value_is_delta_encoded": 1, "filter_size": 0, "raw_key_size": 17, "raw_average_key_size": 17, "raw_value_size": 8, "raw_average_value_size": 8, "num_data_blocks": 1, "num_entries": 1, "num_filter_entries": 0, "num_deletions": 0, "num_merge_operands": 0, "num_range_deletions": 0, "format_version": 0, "fixed_key_len": 0, "filter_policy": "", "column_family_name": "default", "column_family_id": 0, "comparator": "leveldb.BytewiseComparator", "user_defined_timestamps_persisted": 1, "key_largest_seqno": 365, "merge_operator": "nullptr", "prefix_extractor_name": "nullptr", "property_collectors": "[]", "compression": "Snappy", "compression_options": "window_bits=-14; level=32767; strategy=0; max_dict_bytes=0; zstd_max_train_bytes=0; enabled=0; max_dict_buffer_bytes=0; use_zstd_dict_trainer=1; ", "creation_time": 1796209937, "oldest_key_time": 0, "file_creation_time": 0, "slow_compression_estimated_data_size": 0, "fast_compression_estimated_data_size": 0, "db_id": "02506f82-ee07-11f1-b5da-f09e4a4b8c7c", "db_session_id": "TZ2H3CL5OCGKWOF3TMHU", "orig_file_number": 13, "seqno_to_time_mapping": "N/A"}}
+2026/12/02-12:12:17.552976 2004 EVENT_LOG_v1 {"time_micros": 1796209937552954, "job": 1, "event": "recovery_finished"}
+2026/12/02-12:12:17.554805 2004 [db\version_set.cc:5560] Creating manifest 15
+2026/12/02-12:12:17.582637 2004 [db\db_impl\db_impl_open.cc:2239] SstFileManager instance 000001DB7242E690
+2026/12/02-12:12:17.587431 2004 [file\delete_scheduler.cc:78] Deleted file data\node1\state/000009.log immediately, rate_bytes_per_sec 0, total_trash_size 0, total_size 2849, max_trash_db_ratio 0.250000
+2026/12/02-12:12:17.588079 2004 DB pointer 000001DB73BC9100
+2026/12/02-12:12:17.588997 5bdc [db\db_impl\db_impl.cc:1198] ------- DUMPING STATS -------
+2026/12/02-12:12:17.589043 5bdc [db\db_impl\db_impl.cc:1199] 
+** DB Stats **
+Uptime(secs): 0.1 total, 0.1 interval
+Cumulative writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      2/0    2.78 KB   0.5      0.0     0.0      0.0       0.0      0.0       0.0   1.0      0.0      0.2      0.01              0.00         1    0.006       0      0       0.0       0.0
+ Sum      2/0    2.78 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   1.0      0.0      0.2      0.01              0.00         1    0.006       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   1.0      0.0      0.2      0.01              0.00         1    0.006       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+User      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.2      0.01              0.00         1    0.006       0      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.1 total, 0.1 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.02 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.02 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@000001DB727B7530#13720 capacity: 32.00 MB seed: 304925487 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 0.000124 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+2026/12/02-12:12:19.970904 6468 [db\db_impl\db_impl.cc:500] Shutdown: canceling all background work
+2026/12/02-12:12:19.978858 6468 [db\db_impl\db_impl.cc:709] Shutdown complete

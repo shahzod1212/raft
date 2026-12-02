@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1710" height="650" viewBox="0 0 1710 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="855" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Total disk usage</text>
+<text x="855" y="64" text-anchor="middle" font-family="Arial" font-size="13" fill="#555">Mean across trials; ±1 standard deviation when at least two trials are available</text>
+<text transform="translate(24 285) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="13">Bytes on disk across nodes</text>
+<line x1="90" y1="485.0" x2="1675" y2="485.0" stroke="#e5e7eb"/>
+<text x="80" y="489.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">0.00</text>
+<line x1="90" y1="405.0" x2="1675" y2="405.0" stroke="#e5e7eb"/>
+<text x="80" y="409.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">1.3M</text>
+<line x1="90" y1="325.0" x2="1675" y2="325.0" stroke="#e5e7eb"/>
+<text x="80" y="329.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">2.5M</text>
+<line x1="90" y1="245.0" x2="1675" y2="245.0" stroke="#e5e7eb"/>
+<text x="80" y="249.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">3.8M</text>
+<line x1="90" y1="165.0" x2="1675" y2="165.0" stroke="#e5e7eb"/>
+<text x="80" y="169.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">5.0M</text>
+<line x1="90" y1="85.0" x2="1675" y2="85.0" stroke="#e5e7eb"/>
+<text x="80" y="89.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">6.3M</text>
+<rect x="135.0" y="269.2" width="42.0" height="215.8" fill="#2563eb"><title>RAFT, 3 nodes, 50/50 write/read, 1 trials: 3376222.000</title></rect>
+<text x="156.0" y="262.2" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.4M</text>
+<text x="156.0" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT</text>
+<text x="156.0" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="156.0" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="267.1" y="454.4" width="42.0" height="30.6" fill="#2563eb"><title>RAFT, 3 nodes, 5/95 write/read, 1 trials: 478303.000</title></rect>
+<text x="288.1" y="447.4" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">478.3k</text>
+<text x="288.1" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT</text>
+<text x="288.1" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="288.1" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="399.2" y="137.2" width="42.0" height="347.8" fill="#2563eb"><title>RAFT, 5 nodes, 50/50 write/read, 1 trials: 5442648.000</title></rect>
+<text x="420.2" y="130.2" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">5.4M</text>
+<text x="420.2" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT</text>
+<text x="420.2" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="420.2" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="531.3" y="447.0" width="42.0" height="38.0" fill="#2563eb"><title>RAFT, 5 nodes, 5/95 write/read, 1 trials: 594471.000</title></rect>
+<text x="552.3" y="440.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">594.5k</text>
+<text x="552.3" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT</text>
+<text x="552.3" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="552.3" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="663.4" y="270.6" width="42.0" height="214.4" fill="#f59e0b"><title>RAFT-DA, 3 nodes, 50/50 write/read, 1 trials: 3354698.000</title></rect>
+<text x="684.4" y="263.6" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.4M</text>
+<text x="684.4" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT-DA</text>
+<text x="684.4" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="684.4" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="795.5" y="453.7" width="42.0" height="31.3" fill="#f59e0b"><title>RAFT-DA, 3 nodes, 5/95 write/read, 1 trials: 490175.000</title></rect>
+<text x="816.5" y="446.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">490.2k</text>
+<text x="816.5" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT-DA</text>
+<text x="816.5" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="816.5" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="927.5" y="137.5" width="42.0" height="347.5" fill="#f59e0b"><title>RAFT-DA, 5 nodes, 50/50 write/read, 1 trials: 5438269.000</title></rect>
+<text x="948.5" y="130.5" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">5.4M</text>
+<text x="948.5" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT-DA</text>
+<text x="948.5" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="948.5" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="1059.6" y="446.6" width="42.0" height="38.4" fill="#f59e0b"><title>RAFT-DA, 5 nodes, 5/95 write/read, 1 trials: 600958.000</title></rect>
+<text x="1080.6" y="439.6" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">601.0k</text>
+<text x="1080.6" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">RAFT-DA</text>
+<text x="1080.6" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="1080.6" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="1191.7" y="307.1" width="42.0" height="177.9" fill="#10b981"><title>ALO, 3 nodes, 50/50 write/read, 1 trials: 2783301.000</title></rect>
+<text x="1212.7" y="300.1" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">2.8M</text>
+<text x="1212.7" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">ALO</text>
+<text x="1212.7" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="1212.7" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="1323.8" y="460.5" width="42.0" height="24.5" fill="#10b981"><title>ALO, 3 nodes, 5/95 write/read, 1 trials: 383167.000</title></rect>
+<text x="1344.8" y="453.5" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">383.2k</text>
+<text x="1344.8" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">ALO</text>
+<text x="1344.8" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">3 nodes</text>
+<text x="1344.8" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="1455.9" y="208.6" width="42.0" height="276.4" fill="#10b981"><title>ALO, 5 nodes, 50/50 write/read, 1 trials: 4325222.000</title></rect>
+<text x="1476.9" y="201.6" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.3M</text>
+<text x="1476.9" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">ALO</text>
+<text x="1476.9" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="1476.9" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">50/50 W/R</text>
+<rect x="1588.0" y="456.7" width="42.0" height="28.3" fill="#10b981"><title>ALO, 5 nodes, 5/95 write/read, 1 trials: 442968.000</title></rect>
+<text x="1609.0" y="449.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">443.0k</text>
+<text x="1609.0" y="505" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">ALO</text>
+<text x="1609.0" y="521" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5 nodes</text>
+<text x="1609.0" y="537" text-anchor="middle" font-family="Arial" font-size="11" fill="#333">5/95 W/R</text>
+<rect x="637.5" y="565" width="14" height="14" fill="#2563eb"/>
+<text x="657.5" y="577" font-family="Arial" font-size="12">RAFT</text>
+<rect x="782.5" y="565" width="14" height="14" fill="#f59e0b"/>
+<text x="802.5" y="577" font-family="Arial" font-size="12">RAFT-DA</text>
+<rect x="927.5" y="565" width="14" height="14" fill="#10b981"/>
+<text x="947.5" y="577" font-family="Arial" font-size="12">ALO</text>
+<text x="855" y="620" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">Write/read ratios; generated workload uses a Zipfian key distribution</text>
+</svg>

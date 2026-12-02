@@ -1,0 +1,6 @@
+"Event","ElapsedMs","RecoveryMs","Detail"
+"follower-killed","29412.7568","0","SIGKILL node2-three"
+"follower-rejoined","47574.1019","0","node2-three caught up"
+"leader-killed","49124.1124","0","SIGKILL node1-three"
+"leader-recovered","49692.9957","568.5872","First write succeeded through the replacement leader"
+"leader-rejoined","65986.163","0","node1-three caught up as a follower"

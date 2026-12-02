@@ -1,0 +1,184 @@
+x-node-base: &node-base
+  image: raft-kv:local
+  build:
+    context: .
+    dockerfile: Dockerfile
+  restart: unless-stopped
+  cpus: ${NODE_CPUS:-1.0}
+  mem_limit: ${NODE_MEMORY:-512M}
+  deploy:
+    resources:
+      limits:
+        cpus: ${NODE_CPUS:-1.0}
+        memory: ${NODE_MEMORY:-512M}
+  environment: &common-environment
+    MODE: ${MODE:-RAFT}
+    APPLY_DELAY: ${APPLY_DELAY_MS:-10}
+    STATE_STORE: ${STATE_STORE:-rocksdb}
+    DATA_DIR: /data
+    ELECTION_MIN: 1000
+    ELECTION_MAX: 1500
+    HEARTBEAT: 200
+    SNAPSHOT_THRESHOLD: 0
+    TRACE: "false"
+  expose:
+    - "8080"
+
+services:
+  node1-three:
+    <<: *node-base
+    profiles: ["three-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node1
+      ROLE: SER
+      SELF_URL: http://node1-three:8080
+      PEERS: node2-three=http://node2-three:8080=SER,node3-three=http://node3-three:8080=LOR
+    ports:
+      - "8081:8080"
+    networks:
+      - cluster-three
+    volumes:
+      - node1-three-data:/data
+
+  node2-three:
+    <<: *node-base
+    profiles: ["three-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node2
+      ROLE: SER
+      SELF_URL: http://node2-three:8080
+      PEERS: node1-three=http://node1-three:8080=SER,node3-three=http://node3-three:8080=LOR
+    ports:
+      - "8082:8080"
+    networks:
+      - cluster-three
+    volumes:
+      - node2-three-data:/data
+
+  node3-three:
+    <<: *node-base
+    profiles: ["three-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node3
+      ROLE: LOR
+      SELF_URL: http://node3-three:8080
+      PEERS: node1-three=http://node1-three:8080=SER,node2-three=http://node2-three:8080=SER
+    ports:
+      - "8083:8080"
+    networks:
+      - cluster-three
+    volumes:
+      - node3-three-data:/data
+
+  node1-five:
+    <<: *node-base
+    profiles: ["five-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node1
+      ROLE: SER
+      SELF_URL: http://node1-five:8080
+      PEERS: node2-five=http://node2-five:8080=SER,node3-five=http://node3-five:8080=SER,node4-five=http://node4-five:8080=LOR,node5-five=http://node5-five:8080=LOR
+    ports:
+      - "8101:8080"
+    networks:
+      - cluster-five
+    volumes:
+      - node1-five-data:/data
+
+  node2-five:
+    <<: *node-base
+    profiles: ["five-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node2
+      ROLE: SER
+      SELF_URL: http://node2-five:8080
+      PEERS: node1-five=http://node1-five:8080=SER,node3-five=http://node3-five:8080=SER,node4-five=http://node4-five:8080=LOR,node5-five=http://node5-five:8080=LOR
+    ports:
+      - "8102:8080"
+    networks:
+      - cluster-five
+    volumes:
+      - node2-five-data:/data
+
+  node3-five:
+    <<: *node-base
+    profiles: ["five-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node3
+      ROLE: SER
+      SELF_URL: http://node3-five:8080
+      PEERS: node1-five=http://node1-five:8080=SER,node2-five=http://node2-five:8080=SER,node4-five=http://node4-five:8080=LOR,node5-five=http://node5-five:8080=LOR
+    ports:
+      - "8103:8080"
+    networks:
+      - cluster-five
+    volumes:
+      - node3-five-data:/data
+
+  node4-five:
+    <<: *node-base
+    profiles: ["five-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node4
+      ROLE: LOR
+      SELF_URL: http://node4-five:8080
+      PEERS: node1-five=http://node1-five:8080=SER,node2-five=http://node2-five:8080=SER,node3-five=http://node3-five:8080=SER,node5-five=http://node5-five:8080=LOR
+    ports:
+      - "8104:8080"
+    networks:
+      - cluster-five
+    volumes:
+      - node4-five-data:/data
+
+  node5-five:
+    <<: *node-base
+    profiles: ["five-node"]
+    environment:
+      <<: *common-environment
+      PORT: 8080
+      NODE_ID: node5
+      ROLE: LOR
+      SELF_URL: http://node5-five:8080
+      PEERS: node1-five=http://node1-five:8080=SER,node2-five=http://node2-five:8080=SER,node3-five=http://node3-five:8080=SER,node4-five=http://node4-five:8080=LOR
+    ports:
+      - "8105:8080"
+    networks:
+      - cluster-five
+    volumes:
+      - node5-five-data:/data
+
+networks:
+  cluster-three:
+  cluster-five:
+
+volumes:
+  node1-three-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node1-three-data"
+  node2-three-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node2-three-data"
+  node3-three-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node3-three-data"
+  node1-five-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node1-five-data"
+  node2-five-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node2-five-data"
+  node3-five-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node3-five-data"
+  node4-five-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node4-five-data"
+  node5-five-data:
+    name: "${COMPOSE_PROJECT_NAME:-raft-kv}-node5-five-data"

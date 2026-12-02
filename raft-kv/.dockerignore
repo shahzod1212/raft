@@ -1,0 +1,9 @@
+.git
+.gitignore
+.dockerignore
+.mvn
+data
+target
+results
+*.ps1
+*.md

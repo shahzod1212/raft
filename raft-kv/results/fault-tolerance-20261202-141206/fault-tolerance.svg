@@ -1,0 +1,554 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="600" y="35" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">RAFT reliability: failures, quorum loss, and recovery</text>
+<text x="600" y="59" text-anchor="middle" font-family="Arial" font-size="13" fill="#555">Write latency over time; shaded regions mark leader election and majority outage</text>
+<text transform="translate(24 267.5) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="13">Write or leader-check duration (ms)</text>
+<text x="617.5" y="505" text-anchor="middle" font-family="Arial" font-size="13">Elapsed experiment time (seconds)</text>
+<line x1="85" y1="455.0" x2="1150" y2="455.0" stroke="#e5e7eb"/>
+<text x="75" y="459.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">0</text>
+<text x="85.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">0.0</text>
+<line x1="85" y1="380.0" x2="1150" y2="380.0" stroke="#e5e7eb"/>
+<text x="75" y="384.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">465</text>
+<text x="298.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">20.2</text>
+<line x1="85" y1="305.0" x2="1150" y2="305.0" stroke="#e5e7eb"/>
+<text x="75" y="309.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">930</text>
+<text x="511.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">40.3</text>
+<line x1="85" y1="230.0" x2="1150" y2="230.0" stroke="#e5e7eb"/>
+<text x="75" y="234.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">1395</text>
+<text x="724.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">60.5</text>
+<line x1="85" y1="155.0" x2="1150" y2="155.0" stroke="#e5e7eb"/>
+<text x="75" y="159.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">1861</text>
+<text x="937.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">80.7</text>
+<line x1="85" y1="80.0" x2="1150" y2="80.0" stroke="#e5e7eb"/>
+<text x="75" y="84.0" text-anchor="end" font-family="Arial" font-size="11" fill="#555">2326</text>
+<text x="1150.0" y="475" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">100.9</text>
+<rect x="353.6" y="80" width="28.5" height="375" fill="#2563eb" opacity="0.07"/>
+<text x="367.9" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Baseline</text>
+<circle cx="353.6" cy="447.3" r="3.5" fill="#111827"><title>Baseline; write; duration 47.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="354.1" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 27.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="354.4" cy="449.9" r="3.5" fill="#111827"><title>Baseline; write; duration 31.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="354.7" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="355.1" cy="449.5" r="3.5" fill="#111827"><title>Baseline; write; duration 33.90 ms; 1 attempts; success 1; </title></circle>
+<circle cx="355.4" cy="449.9" r="3.5" fill="#111827"><title>Baseline; write; duration 31.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="355.7" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 27.90 ms; 1 attempts; success 1; </title></circle>
+<circle cx="356.0" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 28.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="356.3" cy="450.4" r="3.5" fill="#111827"><title>Baseline; write; duration 28.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="356.6" cy="450.6" r="3.5" fill="#111827"><title>Baseline; write; duration 27.35 ms; 1 attempts; success 1; </title></circle>
+<circle cx="356.9" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.75 ms; 1 attempts; success 1; </title></circle>
+<circle cx="357.2" cy="449.6" r="3.5" fill="#111827"><title>Baseline; write; duration 33.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="357.6" cy="449.8" r="3.5" fill="#111827"><title>Baseline; write; duration 32.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="357.9" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="358.3" cy="449.2" r="3.5" fill="#111827"><title>Baseline; write; duration 36.03 ms; 1 attempts; success 1; </title></circle>
+<circle cx="358.7" cy="448.7" r="3.5" fill="#111827"><title>Baseline; write; duration 39.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="359.0" cy="450.2" r="3.5" fill="#111827"><title>Baseline; write; duration 29.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="359.5" cy="447.0" r="3.5" fill="#111827"><title>Baseline; write; duration 49.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="359.8" cy="451.1" r="3.5" fill="#111827"><title>Baseline; write; duration 24.13 ms; 1 attempts; success 1; </title></circle>
+<circle cx="360.0" cy="451.2" r="3.5" fill="#111827"><title>Baseline; write; duration 23.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="360.3" cy="450.4" r="3.5" fill="#111827"><title>Baseline; write; duration 28.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="360.6" cy="450.3" r="3.5" fill="#111827"><title>Baseline; write; duration 29.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="360.9" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="361.2" cy="449.6" r="3.5" fill="#111827"><title>Baseline; write; duration 33.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="361.5" cy="450.9" r="3.5" fill="#111827"><title>Baseline; write; duration 25.26 ms; 1 attempts; success 1; </title></circle>
+<circle cx="361.7" cy="451.2" r="3.5" fill="#111827"><title>Baseline; write; duration 23.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="362.0" cy="451.1" r="3.5" fill="#111827"><title>Baseline; write; duration 24.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="362.3" cy="450.9" r="3.5" fill="#111827"><title>Baseline; write; duration 25.70 ms; 1 attempts; success 1; </title></circle>
+<circle cx="362.5" cy="451.2" r="3.5" fill="#111827"><title>Baseline; write; duration 23.35 ms; 1 attempts; success 1; </title></circle>
+<circle cx="362.9" cy="449.7" r="3.5" fill="#111827"><title>Baseline; write; duration 33.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="363.3" cy="448.4" r="3.5" fill="#111827"><title>Baseline; write; duration 40.80 ms; 1 attempts; success 1; </title></circle>
+<circle cx="363.6" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 28.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="363.9" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="364.1" cy="451.6" r="3.5" fill="#111827"><title>Baseline; write; duration 21.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="364.4" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 22.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="364.6" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="364.8" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="365.2" cy="449.9" r="3.5" fill="#111827"><title>Baseline; write; duration 31.91 ms; 1 attempts; success 1; </title></circle>
+<circle cx="365.4" cy="451.2" r="3.5" fill="#111827"><title>Baseline; write; duration 23.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="365.7" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.23 ms; 1 attempts; success 1; </title></circle>
+<circle cx="365.9" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="366.1" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="366.4" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 22.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="366.6" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.56 ms; 1 attempts; success 1; </title></circle>
+<circle cx="366.8" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="367.1" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.51 ms; 1 attempts; success 1; </title></circle>
+<circle cx="367.3" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.56 ms; 1 attempts; success 1; </title></circle>
+<circle cx="367.6" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.35 ms; 1 attempts; success 1; </title></circle>
+<circle cx="367.8" cy="450.9" r="3.5" fill="#111827"><title>Baseline; write; duration 25.21 ms; 1 attempts; success 1; </title></circle>
+<circle cx="368.1" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 23.21 ms; 1 attempts; success 1; </title></circle>
+<circle cx="368.3" cy="450.9" r="3.5" fill="#111827"><title>Baseline; write; duration 25.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="368.7" cy="449.6" r="3.5" fill="#111827"><title>Baseline; write; duration 33.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="369.0" cy="450.4" r="3.5" fill="#111827"><title>Baseline; write; duration 28.23 ms; 1 attempts; success 1; </title></circle>
+<circle cx="369.3" cy="450.3" r="3.5" fill="#111827"><title>Baseline; write; duration 29.02 ms; 1 attempts; success 1; </title></circle>
+<circle cx="369.6" cy="450.4" r="3.5" fill="#111827"><title>Baseline; write; duration 28.44 ms; 1 attempts; success 1; </title></circle>
+<circle cx="369.9" cy="450.0" r="3.5" fill="#111827"><title>Baseline; write; duration 30.71 ms; 1 attempts; success 1; </title></circle>
+<circle cx="370.2" cy="450.6" r="3.5" fill="#111827"><title>Baseline; write; duration 27.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="370.5" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 23.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="370.8" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 27.73 ms; 1 attempts; success 1; </title></circle>
+<circle cx="371.1" cy="449.5" r="3.5" fill="#111827"><title>Baseline; write; duration 33.93 ms; 1 attempts; success 1; </title></circle>
+<circle cx="371.4" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 22.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="371.6" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 22.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="371.9" cy="450.3" r="3.5" fill="#111827"><title>Baseline; write; duration 29.32 ms; 1 attempts; success 1; </title></circle>
+<circle cx="372.2" cy="450.3" r="3.5" fill="#111827"><title>Baseline; write; duration 29.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="372.5" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="372.8" cy="450.8" r="3.5" fill="#111827"><title>Baseline; write; duration 26.21 ms; 1 attempts; success 1; </title></circle>
+<circle cx="373.1" cy="451.0" r="3.5" fill="#111827"><title>Baseline; write; duration 24.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="373.4" cy="450.6" r="3.5" fill="#111827"><title>Baseline; write; duration 27.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="373.6" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="373.8" cy="451.7" r="3.5" fill="#111827"><title>Baseline; write; duration 20.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="374.3" cy="447.1" r="3.5" fill="#111827"><title>Baseline; write; duration 48.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="374.7" cy="449.6" r="3.5" fill="#111827"><title>Baseline; write; duration 33.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="375.0" cy="449.7" r="3.5" fill="#111827"><title>Baseline; write; duration 32.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="375.4" cy="449.7" r="3.5" fill="#111827"><title>Baseline; write; duration 32.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="375.7" cy="450.2" r="3.5" fill="#111827"><title>Baseline; write; duration 29.91 ms; 1 attempts; success 1; </title></circle>
+<circle cx="376.0" cy="450.0" r="3.5" fill="#111827"><title>Baseline; write; duration 30.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="376.3" cy="450.5" r="3.5" fill="#111827"><title>Baseline; write; duration 27.70 ms; 1 attempts; success 1; </title></circle>
+<circle cx="376.6" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.44 ms; 1 attempts; success 1; </title></circle>
+<circle cx="376.8" cy="451.6" r="3.5" fill="#111827"><title>Baseline; write; duration 21.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="377.1" cy="450.7" r="3.5" fill="#111827"><title>Baseline; write; duration 26.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="377.3" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 22.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="377.5" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.40 ms; 1 attempts; success 1; </title></circle>
+<circle cx="377.8" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="378.0" cy="451.6" r="3.5" fill="#111827"><title>Baseline; write; duration 21.26 ms; 1 attempts; success 1; </title></circle>
+<circle cx="378.2" cy="451.4" r="3.5" fill="#111827"><title>Baseline; write; duration 22.55 ms; 1 attempts; success 1; </title></circle>
+<circle cx="378.5" cy="451.1" r="3.5" fill="#111827"><title>Baseline; write; duration 24.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="378.8" cy="450.6" r="3.5" fill="#111827"><title>Baseline; write; duration 26.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="379.1" cy="449.9" r="3.5" fill="#111827"><title>Baseline; write; duration 31.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="379.5" cy="449.2" r="3.5" fill="#111827"><title>Baseline; write; duration 35.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="379.7" cy="451.3" r="3.5" fill="#111827"><title>Baseline; write; duration 23.07 ms; 1 attempts; success 1; </title></circle>
+<circle cx="380.0" cy="451.7" r="3.5" fill="#111827"><title>Baseline; write; duration 20.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="380.2" cy="451.6" r="3.5" fill="#111827"><title>Baseline; write; duration 21.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="380.4" cy="451.7" r="3.5" fill="#111827"><title>Baseline; write; duration 20.24 ms; 1 attempts; success 1; </title></circle>
+<circle cx="380.6" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.81 ms; 1 attempts; success 1; </title></circle>
+<circle cx="380.9" cy="451.2" r="3.5" fill="#111827"><title>Baseline; write; duration 23.65 ms; 1 attempts; success 1; </title></circle>
+<circle cx="381.1" cy="451.6" r="3.5" fill="#111827"><title>Baseline; write; duration 21.03 ms; 1 attempts; success 1; </title></circle>
+<circle cx="381.3" cy="451.8" r="3.5" fill="#111827"><title>Baseline; write; duration 19.91 ms; 1 attempts; success 1; </title></circle>
+<circle cx="381.6" cy="450.4" r="3.5" fill="#111827"><title>Baseline; write; duration 28.76 ms; 1 attempts; success 1; </title></circle>
+<circle cx="381.9" cy="451.5" r="3.5" fill="#111827"><title>Baseline; write; duration 21.44 ms; 1 attempts; success 1; </title></circle>
+<circle cx="382.1" cy="450.9" r="3.5" fill="#111827"><title>Baseline; write; duration 25.61 ms; 1 attempts; success 1; </title></circle>
+<rect x="399.1" y="80" width="24.7" height="375" fill="#f59e0b" opacity="0.07"/>
+<text x="411.4" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Follower offline</text>
+<circle cx="399.1" cy="450.9" r="3.5" fill="#111827"><title>Follower offline; write; duration 25.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="399.3" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="399.6" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="399.8" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.74 ms; 1 attempts; success 1; </title></circle>
+<circle cx="400.0" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="400.2" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="400.5" cy="451.2" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="400.8" cy="450.1" r="3.5" fill="#111827"><title>Follower offline; write; duration 30.26 ms; 1 attempts; success 1; </title></circle>
+<circle cx="401.1" cy="450.0" r="3.5" fill="#111827"><title>Follower offline; write; duration 30.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="401.4" cy="450.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 27.74 ms; 1 attempts; success 1; </title></circle>
+<circle cx="401.7" cy="450.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="402.0" cy="450.2" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="402.3" cy="450.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="402.6" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="402.8" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="403.0" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.38 ms; 1 attempts; success 1; </title></circle>
+<circle cx="403.3" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="403.8" cy="446.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 50.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="404.1" cy="450.9" r="3.5" fill="#111827"><title>Follower offline; write; duration 25.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="404.3" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.60 ms; 1 attempts; success 1; </title></circle>
+<circle cx="404.5" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.15 ms; 1 attempts; success 1; </title></circle>
+<circle cx="404.8" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="405.0" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="405.2" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="405.4" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="405.7" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.60 ms; 1 attempts; success 1; </title></circle>
+<circle cx="405.9" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="406.2" cy="451.1" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="406.4" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="406.7" cy="449.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 32.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="407.0" cy="450.9" r="3.5" fill="#111827"><title>Follower offline; write; duration 25.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="407.7" cy="444.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 65.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="408.0" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.12 ms; 1 attempts; success 1; </title></circle>
+<circle cx="408.2" cy="450.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 26.13 ms; 1 attempts; success 1; </title></circle>
+<circle cx="408.4" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="408.7" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.91 ms; 1 attempts; success 1; </title></circle>
+<circle cx="408.9" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.95 ms; 1 attempts; success 1; </title></circle>
+<circle cx="409.1" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="409.4" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.77 ms; 1 attempts; success 1; </title></circle>
+<circle cx="409.6" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="409.8" cy="451.2" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="410.1" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.82 ms; 1 attempts; success 1; </title></circle>
+<circle cx="410.3" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="410.5" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.71 ms; 1 attempts; success 1; </title></circle>
+<circle cx="410.8" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.54 ms; 1 attempts; success 1; </title></circle>
+<circle cx="411.0" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="411.2" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.97 ms; 1 attempts; success 1; </title></circle>
+<circle cx="411.4" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="411.7" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="412.0" cy="450.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 28.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="412.2" cy="451.1" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="412.4" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="412.7" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="412.9" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.62 ms; 1 attempts; success 1; </title></circle>
+<circle cx="413.1" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="413.3" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="413.6" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="413.8" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="414.0" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.34 ms; 1 attempts; success 1; </title></circle>
+<circle cx="414.2" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="414.4" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="414.7" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.74 ms; 1 attempts; success 1; </title></circle>
+<circle cx="414.9" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="415.1" cy="451.9" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.24 ms; 1 attempts; success 1; </title></circle>
+<circle cx="415.4" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="415.6" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="415.8" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.45 ms; 1 attempts; success 1; </title></circle>
+<circle cx="416.0" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="416.3" cy="451.1" r="3.5" fill="#111827"><title>Follower offline; write; duration 24.43 ms; 1 attempts; success 1; </title></circle>
+<circle cx="416.5" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="416.7" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="417.0" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="417.2" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.41 ms; 1 attempts; success 1; </title></circle>
+<circle cx="417.4" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="417.6" cy="451.5" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.54 ms; 1 attempts; success 1; </title></circle>
+<circle cx="417.9" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.03 ms; 1 attempts; success 1; </title></circle>
+<circle cx="418.2" cy="450.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 29.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="418.4" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.07 ms; 1 attempts; success 1; </title></circle>
+<circle cx="418.6" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.41 ms; 1 attempts; success 1; </title></circle>
+<circle cx="418.9" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="419.1" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.05 ms; 1 attempts; success 1; </title></circle>
+<circle cx="419.3" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="419.6" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="419.8" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="420.0" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="420.3" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.93 ms; 1 attempts; success 1; </title></circle>
+<circle cx="420.5" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.93 ms; 1 attempts; success 1; </title></circle>
+<circle cx="420.7" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="420.9" cy="451.3" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="421.2" cy="451.7" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="421.4" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="421.7" cy="450.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 28.77 ms; 1 attempts; success 1; </title></circle>
+<circle cx="421.9" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="422.1" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="422.4" cy="451.4" r="3.5" fill="#111827"><title>Follower offline; write; duration 22.21 ms; 1 attempts; success 1; </title></circle>
+<circle cx="422.9" cy="447.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 46.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="423.1" cy="451.6" r="3.5" fill="#111827"><title>Follower offline; write; duration 21.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="423.3" cy="451.1" r="3.5" fill="#111827"><title>Follower offline; write; duration 23.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="423.6" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 19.73 ms; 1 attempts; success 1; </title></circle>
+<circle cx="423.8" cy="451.8" r="3.5" fill="#111827"><title>Follower offline; write; duration 20.05 ms; 1 attempts; success 1; </title></circle>
+<rect x="547.1" y="80" width="23.7" height="375" fill="#10b981" opacity="0.07"/>
+<text x="558.9" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Follower rejoined</text>
+<circle cx="547.1" cy="449.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 32.85 ms; 1 attempts; success 1; </title></circle>
+<circle cx="547.3" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.37 ms; 1 attempts; success 1; </title></circle>
+<circle cx="547.6" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.37 ms; 1 attempts; success 1; </title></circle>
+<circle cx="547.8" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="548.1" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="548.5" cy="448.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 37.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="548.7" cy="450.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 26.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="549.0" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.80 ms; 1 attempts; success 1; </title></circle>
+<circle cx="549.2" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.75 ms; 1 attempts; success 1; </title></circle>
+<circle cx="549.4" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="549.7" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 25.00 ms; 1 attempts; success 1; </title></circle>
+<circle cx="549.9" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.59 ms; 1 attempts; success 1; </title></circle>
+<circle cx="550.1" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.75 ms; 1 attempts; success 1; </title></circle>
+<circle cx="550.4" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.61 ms; 1 attempts; success 1; </title></circle>
+<circle cx="550.6" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="550.9" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.79 ms; 1 attempts; success 1; </title></circle>
+<circle cx="551.1" cy="451.2" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 23.60 ms; 1 attempts; success 1; </title></circle>
+<circle cx="551.4" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="551.6" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.95 ms; 1 attempts; success 1; </title></circle>
+<circle cx="551.9" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="552.1" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.70 ms; 1 attempts; success 1; </title></circle>
+<circle cx="552.3" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="552.6" cy="450.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 29.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="553.0" cy="449.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 36.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="553.4" cy="449.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 32.71 ms; 1 attempts; success 1; </title></circle>
+<circle cx="553.7" cy="449.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 32.43 ms; 1 attempts; success 1; </title></circle>
+<circle cx="554.0" cy="450.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 25.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="554.3" cy="450.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 28.80 ms; 1 attempts; success 1; </title></circle>
+<circle cx="554.5" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.95 ms; 1 attempts; success 1; </title></circle>
+<circle cx="554.8" cy="450.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 29.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="555.1" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="555.3" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.79 ms; 1 attempts; success 1; </title></circle>
+<circle cx="555.5" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.40 ms; 1 attempts; success 1; </title></circle>
+<circle cx="555.8" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="556.0" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="556.2" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="556.4" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="556.7" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="556.9" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.1" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.3" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.6" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="557.8" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="558.1" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="558.3" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="558.6" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 23.91 ms; 1 attempts; success 1; </title></circle>
+<circle cx="558.8" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.0" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.3" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.66 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.5" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.7" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.90 ms; 1 attempts; success 1; </title></circle>
+<circle cx="559.9" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.34 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.1" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.3" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.6" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="560.8" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.07 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.0" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.3" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.84 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.5" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.7" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.02 ms; 1 attempts; success 1; </title></circle>
+<circle cx="561.9" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="562.1" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="562.3" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="562.5" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.25 ms; 1 attempts; success 1; </title></circle>
+<circle cx="562.9" cy="450.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 30.24 ms; 1 attempts; success 1; </title></circle>
+<circle cx="563.1" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="563.3" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.15 ms; 1 attempts; success 1; </title></circle>
+<circle cx="563.5" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="563.7" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="564.0" cy="451.2" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 23.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="564.3" cy="450.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 25.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="564.5" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="564.8" cy="451.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.70 ms; 1 attempts; success 1; </title></circle>
+<circle cx="565.0" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.02 ms; 1 attempts; success 1; </title></circle>
+<circle cx="565.3" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="565.4" cy="452.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 18.75 ms; 1 attempts; success 1; </title></circle>
+<circle cx="565.7" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="565.9" cy="452.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 18.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="566.1" cy="451.3" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.65 ms; 1 attempts; success 1; </title></circle>
+<circle cx="566.3" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="566.6" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="566.8" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="567.0" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="567.3" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 24.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="567.5" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="567.7" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="567.9" cy="451.4" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 22.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="568.2" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="568.4" cy="451.5" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="568.6" cy="452.0" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 18.45 ms; 1 attempts; success 1; </title></circle>
+<circle cx="568.8" cy="451.9" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.25 ms; 1 attempts; success 1; </title></circle>
+<circle cx="569.0" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="569.2" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.23 ms; 1 attempts; success 1; </title></circle>
+<circle cx="569.4" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.12 ms; 1 attempts; success 1; </title></circle>
+<circle cx="569.7" cy="451.8" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 19.59 ms; 1 attempts; success 1; </title></circle>
+<circle cx="569.9" cy="451.1" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 23.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="570.1" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="570.3" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="570.6" cy="451.7" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 20.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="570.8" cy="451.6" r="3.5" fill="#111827"><title>Follower rejoined; write; duration 21.02 ms; 1 attempts; success 1; </title></circle>
+<rect x="580.5" y="80" width="71.5" height="375" fill="#dc2626" opacity="0.07"/>
+<text x="616.3" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Leader failover</text>
+<circle cx="580.5" cy="452.6" r="3.5" fill="#dc2626"><title>Leader failover; leader-probe; duration 14.59 ms; 1 attempts; success 0; NO_LEADER</title></circle>
+<circle cx="604.0" cy="128.9" r="3.5" fill="#dc2626"><title>Leader failover; leader-probe; duration 2022.34 ms; 1 attempts; success 0; LEADER_UNCONFIRMED</title></circle>
+<circle cx="628.0" cy="447.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 45.00 ms; 1 attempts; success 1; </title></circle>
+<circle cx="628.5" cy="446.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 50.32 ms; 1 attempts; success 1; </title></circle>
+<circle cx="628.8" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.02 ms; 1 attempts; success 1; </title></circle>
+<circle cx="629.0" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="629.3" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="629.5" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="629.8" cy="450.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 29.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="630.1" cy="450.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 26.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="630.3" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.85 ms; 1 attempts; success 1; </title></circle>
+<circle cx="630.6" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="630.8" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="631.1" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="631.3" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.56 ms; 1 attempts; success 1; </title></circle>
+<circle cx="631.6" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.58 ms; 1 attempts; success 1; </title></circle>
+<circle cx="631.8" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="632.1" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.82 ms; 1 attempts; success 1; </title></circle>
+<circle cx="632.3" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.79 ms; 1 attempts; success 1; </title></circle>
+<circle cx="632.5" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.88 ms; 1 attempts; success 1; </title></circle>
+<circle cx="632.8" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.82 ms; 1 attempts; success 1; </title></circle>
+<circle cx="633.0" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.32 ms; 1 attempts; success 1; </title></circle>
+<circle cx="633.3" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="633.5" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="633.7" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="634.0" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="634.2" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.53 ms; 1 attempts; success 1; </title></circle>
+<circle cx="634.5" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="634.7" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="635.0" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="635.2" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="635.4" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="635.7" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="635.9" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.03 ms; 1 attempts; success 1; </title></circle>
+<circle cx="636.2" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="636.4" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.25 ms; 1 attempts; success 1; </title></circle>
+<circle cx="636.6" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.36 ms; 1 attempts; success 1; </title></circle>
+<circle cx="636.9" cy="450.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 26.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="637.2" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.53 ms; 1 attempts; success 1; </title></circle>
+<circle cx="637.4" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.05 ms; 1 attempts; success 1; </title></circle>
+<circle cx="637.6" cy="451.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.65 ms; 1 attempts; success 1; </title></circle>
+<circle cx="637.8" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.50 ms; 1 attempts; success 1; </title></circle>
+<circle cx="638.1" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="638.3" cy="452.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="638.5" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.43 ms; 1 attempts; success 1; </title></circle>
+<circle cx="638.7" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.00 ms; 1 attempts; success 1; </title></circle>
+<circle cx="639.0" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="639.2" cy="451.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 19.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="639.4" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.37 ms; 1 attempts; success 1; </title></circle>
+<circle cx="639.7" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.45 ms; 1 attempts; success 1; </title></circle>
+<circle cx="639.9" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.51 ms; 1 attempts; success 1; </title></circle>
+<circle cx="640.1" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.44 ms; 1 attempts; success 1; </title></circle>
+<circle cx="640.3" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.77 ms; 1 attempts; success 1; </title></circle>
+<circle cx="640.6" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="640.8" cy="450.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 25.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="641.1" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="641.3" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.71 ms; 1 attempts; success 1; </title></circle>
+<circle cx="641.6" cy="450.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 25.35 ms; 1 attempts; success 1; </title></circle>
+<circle cx="641.8" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="642.0" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="642.2" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.69 ms; 1 attempts; success 1; </title></circle>
+<circle cx="642.4" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 19.62 ms; 1 attempts; success 1; </title></circle>
+<circle cx="642.7" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="642.9" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="643.1" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.55 ms; 1 attempts; success 1; </title></circle>
+<circle cx="643.4" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="643.6" cy="452.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.82 ms; 1 attempts; success 1; </title></circle>
+<circle cx="643.8" cy="451.2" r="3.5" fill="#111827"><title>Leader failover; write; duration 23.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="644.2" cy="449.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 34.21 ms; 1 attempts; success 1; </title></circle>
+<circle cx="644.5" cy="449.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 31.36 ms; 1 attempts; success 1; </title></circle>
+<circle cx="644.9" cy="449.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 31.34 ms; 1 attempts; success 1; </title></circle>
+<circle cx="645.2" cy="450.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 29.18 ms; 1 attempts; success 1; </title></circle>
+<circle cx="645.5" cy="450.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 30.25 ms; 1 attempts; success 1; </title></circle>
+<circle cx="645.8" cy="450.3" r="3.5" fill="#111827"><title>Leader failover; write; duration 28.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="646.0" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="646.2" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="646.5" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.12 ms; 1 attempts; success 1; </title></circle>
+<circle cx="646.7" cy="452.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.33 ms; 1 attempts; success 1; </title></circle>
+<circle cx="646.9" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="647.1" cy="452.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.59 ms; 1 attempts; success 1; </title></circle>
+<circle cx="647.3" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="647.5" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.84 ms; 1 attempts; success 1; </title></circle>
+<circle cx="647.8" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="648.0" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.52 ms; 1 attempts; success 1; </title></circle>
+<circle cx="648.2" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="648.5" cy="451.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.71 ms; 1 attempts; success 1; </title></circle>
+<circle cx="648.7" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="648.9" cy="451.4" r="3.5" fill="#111827"><title>Leader failover; write; duration 22.59 ms; 1 attempts; success 1; </title></circle>
+<circle cx="649.2" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.37 ms; 1 attempts; success 1; </title></circle>
+<circle cx="649.4" cy="452.0" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="649.6" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 19.76 ms; 1 attempts; success 1; </title></circle>
+<circle cx="649.8" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.28 ms; 1 attempts; success 1; </title></circle>
+<circle cx="650.0" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="650.3" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.99 ms; 1 attempts; success 1; </title></circle>
+<circle cx="650.5" cy="451.1" r="3.5" fill="#111827"><title>Leader failover; write; duration 24.45 ms; 1 attempts; success 1; </title></circle>
+<circle cx="650.7" cy="451.8" r="3.5" fill="#111827"><title>Leader failover; write; duration 19.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="650.9" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="651.2" cy="451.5" r="3.5" fill="#111827"><title>Leader failover; write; duration 21.69 ms; 1 attempts; success 1; </title></circle>
+<circle cx="651.4" cy="451.7" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="651.6" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.83 ms; 1 attempts; success 1; </title></circle>
+<circle cx="651.8" cy="451.6" r="3.5" fill="#111827"><title>Leader failover; write; duration 20.87 ms; 1 attempts; success 1; </title></circle>
+<circle cx="652.0" cy="451.9" r="3.5" fill="#111827"><title>Leader failover; write; duration 18.94 ms; 1 attempts; success 1; </title></circle>
+<rect x="761.4" y="80" width="23.6" height="375" fill="#10b981" opacity="0.07"/>
+<text x="773.2" y="498" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">Cluster recovered</text>
+<circle cx="761.4" cy="451.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.42 ms; 1 attempts; success 1; </title></circle>
+<circle cx="761.6" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.48 ms; 1 attempts; success 1; </title></circle>
+<circle cx="761.8" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.32 ms; 1 attempts; success 1; </title></circle>
+<circle cx="762.1" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="762.3" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.00 ms; 1 attempts; success 1; </title></circle>
+<circle cx="762.6" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="762.8" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="763.0" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.95 ms; 1 attempts; success 1; </title></circle>
+<circle cx="763.2" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.27 ms; 1 attempts; success 1; </title></circle>
+<circle cx="763.5" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.64 ms; 1 attempts; success 1; </title></circle>
+<circle cx="763.7" cy="451.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.74 ms; 1 attempts; success 1; </title></circle>
+<circle cx="763.9" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="764.2" cy="451.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="764.4" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.54 ms; 1 attempts; success 1; </title></circle>
+<circle cx="764.6" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="764.9" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="765.1" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="765.3" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="765.5" cy="452.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 18.69 ms; 1 attempts; success 1; </title></circle>
+<circle cx="765.8" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="766.0" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="766.2" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.58 ms; 1 attempts; success 1; </title></circle>
+<circle cx="766.4" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.89 ms; 1 attempts; success 1; </title></circle>
+<circle cx="766.7" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.02 ms; 1 attempts; success 1; </title></circle>
+<circle cx="766.9" cy="451.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="767.2" cy="451.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.79 ms; 1 attempts; success 1; </title></circle>
+<circle cx="767.4" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.15 ms; 1 attempts; success 1; </title></circle>
+<circle cx="767.6" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="767.9" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.19 ms; 1 attempts; success 1; </title></circle>
+<circle cx="768.1" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.29 ms; 1 attempts; success 1; </title></circle>
+<circle cx="768.3" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.39 ms; 1 attempts; success 1; </title></circle>
+<circle cx="768.5" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="768.8" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.27 ms; 1 attempts; success 1; </title></circle>
+<circle cx="769.0" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.30 ms; 1 attempts; success 1; </title></circle>
+<circle cx="769.2" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.28 ms; 1 attempts; success 1; </title></circle>
+<circle cx="769.4" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.08 ms; 1 attempts; success 1; </title></circle>
+<circle cx="769.6" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.85 ms; 1 attempts; success 1; </title></circle>
+<circle cx="769.8" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.12 ms; 1 attempts; success 1; </title></circle>
+<circle cx="770.2" cy="450.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 30.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="770.4" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="770.6" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.45 ms; 1 attempts; success 1; </title></circle>
+<circle cx="770.8" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.97 ms; 1 attempts; success 1; </title></circle>
+<circle cx="771.0" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.72 ms; 1 attempts; success 1; </title></circle>
+<circle cx="771.3" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.38 ms; 1 attempts; success 1; </title></circle>
+<circle cx="771.5" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.76 ms; 1 attempts; success 1; </title></circle>
+<circle cx="771.7" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.26 ms; 1 attempts; success 1; </title></circle>
+<circle cx="771.9" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.23 ms; 1 attempts; success 1; </title></circle>
+<circle cx="772.1" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="772.3" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.12 ms; 1 attempts; success 1; </title></circle>
+<circle cx="772.5" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="772.8" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="773.0" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="773.2" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.59 ms; 1 attempts; success 1; </title></circle>
+<circle cx="773.4" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="773.7" cy="451.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.58 ms; 1 attempts; success 1; </title></circle>
+<circle cx="773.9" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.98 ms; 1 attempts; success 1; </title></circle>
+<circle cx="774.3" cy="450.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 29.97 ms; 1 attempts; success 1; </title></circle>
+<circle cx="774.5" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.51 ms; 1 attempts; success 1; </title></circle>
+<circle cx="774.7" cy="451.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="775.0" cy="450.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 29.84 ms; 1 attempts; success 1; </title></circle>
+<circle cx="775.3" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="775.5" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.68 ms; 1 attempts; success 1; </title></circle>
+<circle cx="775.9" cy="448.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 39.86 ms; 1 attempts; success 1; </title></circle>
+<circle cx="776.2" cy="451.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.14 ms; 1 attempts; success 1; </title></circle>
+<circle cx="776.5" cy="449.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 33.22 ms; 1 attempts; success 1; </title></circle>
+<circle cx="776.8" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.17 ms; 1 attempts; success 1; </title></circle>
+<circle cx="777.0" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.15 ms; 1 attempts; success 1; </title></circle>
+<circle cx="777.3" cy="450.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 27.43 ms; 1 attempts; success 1; </title></circle>
+<circle cx="777.6" cy="450.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 28.63 ms; 1 attempts; success 1; </title></circle>
+<circle cx="777.9" cy="451.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.54 ms; 1 attempts; success 1; </title></circle>
+<circle cx="778.1" cy="450.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.47 ms; 1 attempts; success 1; </title></circle>
+<circle cx="778.4" cy="451.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.46 ms; 1 attempts; success 1; </title></circle>
+<circle cx="778.7" cy="450.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 29.94 ms; 1 attempts; success 1; </title></circle>
+<circle cx="779.0" cy="451.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 25.04 ms; 1 attempts; success 1; </title></circle>
+<circle cx="779.2" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.20 ms; 1 attempts; success 1; </title></circle>
+<circle cx="779.4" cy="451.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.58 ms; 1 attempts; success 1; </title></circle>
+<circle cx="779.6" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="779.9" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="780.1" cy="451.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.96 ms; 1 attempts; success 1; </title></circle>
+<circle cx="780.7" cy="446.7" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 51.55 ms; 1 attempts; success 1; </title></circle>
+<circle cx="780.9" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.09 ms; 1 attempts; success 1; </title></circle>
+<circle cx="781.1" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 20.10 ms; 1 attempts; success 1; </title></circle>
+<circle cx="781.4" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.97 ms; 1 attempts; success 1; </title></circle>
+<circle cx="781.6" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.31 ms; 1 attempts; success 1; </title></circle>
+<circle cx="781.8" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.49 ms; 1 attempts; success 1; </title></circle>
+<circle cx="782.0" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.78 ms; 1 attempts; success 1; </title></circle>
+<circle cx="782.2" cy="452.0" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 18.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="782.4" cy="451.9" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.11 ms; 1 attempts; success 1; </title></circle>
+<circle cx="782.7" cy="451.5" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.51 ms; 1 attempts; success 1; </title></circle>
+<circle cx="782.9" cy="451.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 24.01 ms; 1 attempts; success 1; </title></circle>
+<circle cx="783.1" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.92 ms; 1 attempts; success 1; </title></circle>
+<circle cx="783.4" cy="451.4" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 22.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="783.6" cy="451.3" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 23.16 ms; 1 attempts; success 1; </title></circle>
+<circle cx="783.8" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.35 ms; 1 attempts; success 1; </title></circle>
+<circle cx="784.0" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.57 ms; 1 attempts; success 1; </title></circle>
+<circle cx="784.3" cy="451.8" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 19.67 ms; 1 attempts; success 1; </title></circle>
+<circle cx="784.4" cy="452.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 18.06 ms; 1 attempts; success 1; </title></circle>
+<circle cx="784.6" cy="452.1" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 18.24 ms; 1 attempts; success 1; </title></circle>
+<circle cx="784.8" cy="452.2" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 17.54 ms; 1 attempts; success 1; </title></circle>
+<circle cx="785.0" cy="451.6" r="3.5" fill="#111827"><title>Cluster recovered; write; duration 21.02 ms; 1 attempts; success 1; </title></circle>
+<rect x="580.3" y="80" width="47.7" height="375" fill="#dc2626" opacity="0.16"/>
+<line x1="580.3" y1="80" x2="580.3" y2="455" stroke="#991b1b" stroke-dasharray="6 4"/>
+<line x1="628.0" y1="80" x2="628.0" y2="455" stroke="#991b1b" stroke-dasharray="6 4"/>
+<text x="585.3" y="94" font-family="Arial" font-size="11" fill="#991b1b">Leader outage / election</text>
+<rect x="855.9" y="80" width="237.0" height="375" fill="#7c3aed" opacity="0.14"/>
+<line x1="855.9" y1="80" x2="855.9" y2="455" stroke="#6d28d9" stroke-dasharray="6 4"/>
+<line x1="1092.9" y1="80" x2="1092.9" y2="455" stroke="#6d28d9" stroke-dasharray="6 4"/>
+<text x="860.9" y="110" font-family="Arial" font-size="11" fill="#6d28d9">Majority unavailable</text>
+<circle cx="465" cy="565" r="4" fill="#111827"/>
+<text x="475" y="569" font-family="Arial" font-size="12">successful write</text>
+<circle cx="620" cy="565" r="4" fill="#dc2626"/>
+<text x="630" y="569" font-family="Arial" font-size="12">no stable leader / failed write</text>
+<text x="85" y="590" font-family="Arial" font-size="11" fill="#333">Baseline: 100/100 writes succeeded; 0 no-leader checks; mean write 27.1 ms</text>
+<text x="85" y="606" font-family="Arial" font-size="11" fill="#333">Follower offline: 100/100 writes succeeded; 0 no-leader checks; mean write 23.5 ms</text>
+<text x="85" y="622" font-family="Arial" font-size="11" fill="#333">Follower rejoined: 100/100 writes succeeded; 0 no-leader checks; mean write 22.6 ms</text>
+<text x="85" y="638" font-family="Arial" font-size="11" fill="#333">Leader failover: 100/100 writes succeeded; 2 no-leader checks; mean write 23.1 ms; leader recovery 4518 ms</text>
+<text x="85" y="654" font-family="Arial" font-size="11" fill="#333">Cluster recovered: 100/100 writes succeeded; 0 no-leader checks; mean write 22.5 ms</text>
+</svg>

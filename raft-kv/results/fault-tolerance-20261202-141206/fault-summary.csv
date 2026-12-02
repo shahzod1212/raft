@@ -1,0 +1,6 @@
+Phase,WriteOperations,Succeeded,FailedWrites,NoLeaderChecks,MeanWriteLatencyMs,P95WriteLatencyMs,LeaderRecoveryMs
+baseline,100,100,0,0,27.129271,36.0307,
+follower-down,100,100,0,0,23.509025,30.2638,
+follower-recovered,100,100,0,0,22.630163,30.2438,
+leader-failover,100,100,0,2,23.105806,30.2494,4517.5125
+cluster-recovered,100,100,0,0,22.52102,29.9421,
